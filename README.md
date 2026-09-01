@@ -1,3 +1,17 @@
+> ## Moved and archived
+>
+> `vibe-lint` now lives in **[marvinrez/vibe-security-check](https://github.com/marvinrez/vibe-security-check)**,
+> as [`skills/vibe-lint/`](https://github.com/marvinrez/vibe-security-check/tree/main/skills/vibe-lint),
+> alongside `vibe-security-check`. The two answer different questions about the same generated code —
+> *can an engineer take this over?* and *can someone else read the data?* — and are maintained
+> together there.
+>
+> This repository is archived and read-only. It also carries a bug that the move fixed: the two
+> reference files sit at the root while `SKILL.md` points at `references/`, so they never loaded.
+> **Install from the new repository, not from here.**
+
+---
+
 # vibe-lint
 
 Engineering guardrails for AI-generated frontend code. Catches vibe coding, enforces design system rules, and gets AI-generated prototypes ready for real handoff.
@@ -80,9 +94,17 @@ Entry and exit animations, stagger lists, gesture handling, and reduced motion s
 
 ## How to install
 
-1. Go to Claude.ai, then Settings, then Skills
-2. Upload `SKILL.md`
-3. Claude activates automatically when you mention any covered tool, vibe coding, code review, design system, or handoff
+Install from [marvinrez/vibe-security-check](https://github.com/marvinrez/vibe-security-check),
+not from this archived copy:
+
+```bash
+git clone https://github.com/marvinrez/vibe-security-check.git
+mkdir -p ~/.claude/skills
+cp -r vibe-security-check/skills/vibe-lint ~/.claude/skills/
+```
+
+Claude activates it automatically when you mention any covered tool, vibe coding, code review,
+design system, or handoff.
 
 ---
 
